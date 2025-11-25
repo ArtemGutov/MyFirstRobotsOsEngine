@@ -26,7 +26,7 @@ namespace MyConsole
             double result = (first_digit + second_digit) / 2;
 
             Console.WriteLine("Среднее арифметическое введенных чисел: " + result);
-
+            // lkj
         }
     }
 }
