@@ -23,6 +23,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CheckPassword", "..\CheckPa
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Урок массивы первые шаги", "..\Урок массивы первые шаги\Урок массивы первые шаги.csproj", "{1B012FBA-E5B1-4B01-BAB9-8538C44A2557}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "methods & arrays HW simple code #35", "..\methods & arrays HW simple code #35\methods & arrays HW simple code #35.csproj", "{696A83F4-5761-4442-8C21-0916600B09D6}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -69,6 +71,10 @@ Global
 		{1B012FBA-E5B1-4B01-BAB9-8538C44A2557}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1B012FBA-E5B1-4B01-BAB9-8538C44A2557}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1B012FBA-E5B1-4B01-BAB9-8538C44A2557}.Release|Any CPU.Build.0 = Release|Any CPU
+		{696A83F4-5761-4442-8C21-0916600B09D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{696A83F4-5761-4442-8C21-0916600B09D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{696A83F4-5761-4442-8C21-0916600B09D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{696A83F4-5761-4442-8C21-0916600B09D6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
